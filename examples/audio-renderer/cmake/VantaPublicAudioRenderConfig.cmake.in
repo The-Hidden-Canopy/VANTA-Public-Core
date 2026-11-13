@@ -1,0 +1,6 @@
+@PACKAGE_INIT@
+include(CMakeFindDependencyMacro)
+find_dependency(VantaPublicAudio 0.1 CONFIG)
+find_dependency(VantaPublicRenderer 0.1 CONFIG)
+include("${CMAKE_CURRENT_LIST_DIR}/VantaPublicAudioRenderTargets.cmake")
+check_required_components(VantaPublicAudioRender)

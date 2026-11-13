@@ -1,0 +1,3 @@
+[workspace]
+members = ["vanta-sys", "vanta", "vanta-module"]
+resolver = "2"

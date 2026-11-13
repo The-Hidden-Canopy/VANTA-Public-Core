@@ -1,0 +1,12 @@
+build*/
+install*/
+.venv/
+__pycache__/
+*.pdb
+*.obj
+*.lib
+*.exe
+*.dll
+# Keep the source-only installed-package consumer example.
+!examples/installed-consumer/
+!examples/installed-consumer/**

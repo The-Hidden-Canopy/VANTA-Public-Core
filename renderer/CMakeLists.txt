@@ -1,0 +1,72 @@
+cmake_minimum_required(VERSION 3.25)
+project(VantaPublicRenderer VERSION 0.1.0 LANGUAGES CXX)
+include(CTest)
+include(GNUInstallDirs)
+include(CMakePackageConfigHelpers)
+if(NOT TARGET VantaPublicRuntime::Runtime)
+  find_package(VantaPublicRuntime 0.1 CONFIG REQUIRED)
+endif()
+if(NOT TARGET VantaUiModels::Models)
+  find_package(VantaUiModels 0.1 CONFIG REQUIRED)
+endif()
+add_library(vanta_public_renderer STATIC src/renderer.cpp src/frame_runner.cpp)
+add_library(VantaPublicRenderer::Renderer ALIAS vanta_public_renderer)
+set_target_properties(vanta_public_renderer PROPERTIES EXPORT_NAME Renderer)
+target_compile_features(vanta_public_renderer PUBLIC cxx_std_20)
+target_include_directories(vanta_public_renderer PUBLIC
+  $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>
+  $<INSTALL_INTERFACE:${CMAKE_INSTALL_INCLUDEDIR}>)
+target_link_libraries(vanta_public_renderer PUBLIC VantaPublicRuntime::Runtime VantaUiModels::Models)
+if(WIN32)
+  target_sources(vanta_public_renderer PRIVATE src/present_win32.cpp)
+  target_link_libraries(vanta_public_renderer PRIVATE gdi32)
+endif()
+if(MSVC)
+  target_compile_options(vanta_public_renderer PRIVATE /W4 /permissive- /utf-8)
+else()
+  target_compile_options(vanta_public_renderer PRIVATE -Wall -Wextra -Wpedantic)
+endif()
+if(BUILD_TESTING)
+  add_executable(public_renderer_tests tests/renderer_tests.cpp)
+  target_link_libraries(public_renderer_tests PRIVATE VantaPublicRenderer::Renderer)
+  add_test(NAME public_renderer COMMAND public_renderer_tests)
+  add_executable(public_frame_runner_tests tests/frame_runner_tests.cpp)
+  target_link_libraries(public_frame_runner_tests PRIVATE VantaPublicRenderer::Renderer)
+  add_test(NAME public_frame_runner COMMAND public_frame_runner_tests)
+  file(WRITE "${CMAKE_CURRENT_BINARY_DIR}/frame_runner_header_check.cpp" "#include <vanta/public_renderer/frame_runner.hpp>\n")
+  add_library(public_frame_runner_header_check OBJECT "${CMAKE_CURRENT_BINARY_DIR}/frame_runner_header_check.cpp")
+  target_link_libraries(public_frame_runner_header_check PRIVATE VantaPublicRenderer::Renderer)
+  file(WRITE "${CMAKE_CURRENT_BINARY_DIR}/renderer_header_check.cpp" "#include <vanta/public_renderer/renderer.hpp>\n")
+  add_library(public_renderer_header_check OBJECT "${CMAKE_CURRENT_BINARY_DIR}/renderer_header_check.cpp")
+  target_link_libraries(public_renderer_header_check PRIVATE VantaPublicRenderer::Renderer)
+  add_executable(public_renderer_headless examples/main.cpp)
+  target_link_libraries(public_renderer_headless PRIVATE VantaPublicRenderer::Renderer)
+  add_test(NAME public_renderer_headless COMMAND public_renderer_headless)
+  if(WIN32)
+    add_executable(public_present_win32_tests tests/present_win32_tests.cpp)
+    target_link_libraries(public_present_win32_tests PRIVATE VantaPublicRenderer::Renderer)
+    add_test(NAME public_present_win32 COMMAND public_present_win32_tests)
+    file(WRITE "${CMAKE_CURRENT_BINARY_DIR}/present_win32_header_check.cpp" "#include <vanta/public_renderer/present_win32.hpp>\n")
+    add_library(public_present_win32_header_check OBJECT "${CMAKE_CURRENT_BINARY_DIR}/present_win32_header_check.cpp")
+    target_link_libraries(public_present_win32_header_check PRIVATE VantaPublicRenderer::Renderer)
+  endif()
+endif()
+install(TARGETS vanta_public_renderer EXPORT VantaPublicRendererTargets ARCHIVE DESTINATION ${CMAKE_INSTALL_LIBDIR})
+install(DIRECTORY include/ DESTINATION ${CMAKE_INSTALL_INCLUDEDIR})
+install(DIRECTORY examples/ DESTINATION ${CMAKE_INSTALL_DATADIR}/vanta-public-renderer/examples)
+install(EXPORT VantaPublicRendererTargets NAMESPACE VantaPublicRenderer:: DESTINATION ${CMAKE_INSTALL_LIBDIR}/cmake/VantaPublicRenderer)
+configure_package_config_file(cmake/VantaPublicRendererConfig.cmake.in
+  ${CMAKE_CURRENT_BINARY_DIR}/VantaPublicRendererConfig.cmake INSTALL_DESTINATION ${CMAKE_INSTALL_LIBDIR}/cmake/VantaPublicRenderer)
+write_basic_package_version_file(${CMAKE_CURRENT_BINARY_DIR}/VantaPublicRendererConfigVersion.cmake
+  VERSION ${PROJECT_VERSION} COMPATIBILITY SameMajorVersion)
+install(FILES ${CMAKE_CURRENT_BINARY_DIR}/VantaPublicRendererConfig.cmake
+  ${CMAKE_CURRENT_BINARY_DIR}/VantaPublicRendererConfigVersion.cmake DESTINATION ${CMAKE_INSTALL_LIBDIR}/cmake/VantaPublicRenderer)
+
+# BEGIN VANTA_PUBLIC_LEGAL
+install(FILES
+  "${CMAKE_CURRENT_SOURCE_DIR}/LICENSE"
+  "${CMAKE_CURRENT_SOURCE_DIR}/OPEN_CANOPY_CONTRACT.md"
+  "${CMAKE_CURRENT_SOURCE_DIR}/ATTRIBUTION.md"
+  DESTINATION "${CMAKE_INSTALL_DATADIR}/vanta-public-renderer/legal"
+  COMPONENT vanta_legal)
+# END VANTA_PUBLIC_LEGAL

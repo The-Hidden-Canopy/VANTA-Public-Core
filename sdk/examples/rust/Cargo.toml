@@ -1,0 +1,7 @@
+[package]
+name = "vanta_outside_example"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+vanta = "=0.1.0"

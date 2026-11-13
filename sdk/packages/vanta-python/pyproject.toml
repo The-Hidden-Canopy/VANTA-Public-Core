@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vanta-python"
+version = "0.1.0"
+description = "Standalone public local-service registry"
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+
+[tool.setuptools]
+license-files = ["LICENSE", "OPEN_CANOPY_CONTRACT.md", "ATTRIBUTION.md"]
+
+[tool.setuptools.packages.find]
+include = ["vanta*"]
+
+[tool.setuptools.package-data]
+vanta = ["*.pyi", "py.typed"]
+

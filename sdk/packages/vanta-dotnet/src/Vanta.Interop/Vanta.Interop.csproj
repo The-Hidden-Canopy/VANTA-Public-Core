@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <PackageId>Vanta.Interop</PackageId>
+    <Version>0.1.0</Version>
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+    <Description>Standalone public callback ABI declarations.</Description>
+    <Authors>The Hidden Canopy</Authors>
+    <ContinuousIntegrationBuild>true</ContinuousIntegrationBuild>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="LICENSE" Pack="true" PackagePath="" />
+    <None Include="OPEN_CANOPY_CONTRACT.md" Pack="true" PackagePath="" />
+    <None Include="ATTRIBUTION.md" Pack="true" PackagePath="" />
+  </ItemGroup>
+</Project>

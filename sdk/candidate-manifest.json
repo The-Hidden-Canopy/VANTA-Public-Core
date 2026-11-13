@@ -1,0 +1,345 @@
+{
+  "schema": 1,
+  "package": "VantaSDK",
+  "version": "0.1.0",
+  "release_approved": false,
+  "scope": "Standalone public callback ABI, plugin lifecycle and local-service registries; no engine runtime or private compatibility catalog",
+  "dependencies": [
+    "CMake >= 3.25",
+    "C compiler",
+    "C++20 compiler and matching standard library"
+  ],
+  "redistribution": "Apache-2.0 applies; official publication and engineering acceptance remain separate from licensed redistribution rights",
+  "files": {
+    "ATTRIBUTION.md": {
+      "sha256": "5b6189efb1c74b555afe568e21b196e29d56e42ceadffe295e1858df9557ade7",
+      "size": 3798
+    },
+    "BINDINGS.md": {
+      "sha256": "0a999360aba1ee94f9e40fcb6cac6e8b589ff2451e5c175362fb72acfd6baae4",
+      "size": 1326
+    },
+    "CMakeLists.txt": {
+      "sha256": "88e3b8fb416a88f770633972e0eb209fae4b38b52f14cee0164d1f96cb8c92b3",
+      "size": 2549
+    },
+    "examples/dotnet/ATTRIBUTION.md": {
+      "sha256": "5b6189efb1c74b555afe568e21b196e29d56e42ceadffe295e1858df9557ade7",
+      "size": 3798
+    },
+    "examples/dotnet/LICENSE": {
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size": 11357
+    },
+    "examples/dotnet/OPEN_CANOPY_CONTRACT.md": {
+      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
+      "size": 5011
+    },
+    "examples/dotnet/OutsideGame.csproj": {
+      "sha256": "24246e32d6ee7e5acac049664b618177d9257dce1b743aa7e7e0e519aef263d9",
+      "size": 357
+    },
+    "examples/dotnet/Program.cs": {
+      "sha256": "f198e099d9b66ed1527c129a8fd8bd0bb38cf5b80d34afb00e5dafad1a31ba64",
+      "size": 940
+    },
+    "examples/plugin/ATTRIBUTION.md": {
+      "sha256": "5b6189efb1c74b555afe568e21b196e29d56e42ceadffe295e1858df9557ade7",
+      "size": 3798
+    },
+    "examples/plugin/CMakeLists.txt": {
+      "sha256": "584de274be8db69ae6c645265a026dc9f1bbae4b4f981d5413523f2f1576f257",
+      "size": 597
+    },
+    "examples/plugin/host.cpp": {
+      "sha256": "bac4b597ddc78a286119b8c7b3ccf7217b0770ce4ea9843b647f0d068dc59fb6",
+      "size": 2693
+    },
+    "examples/plugin/LICENSE": {
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size": 11357
+    },
+    "examples/plugin/OPEN_CANOPY_CONTRACT.md": {
+      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
+      "size": 5011
+    },
+    "examples/plugin/plugin.c": {
+      "sha256": "918d729bc4f2c71deac900d78921927873fb42973c20e7c51dbd58a499d64d63",
+      "size": 668
+    },
+    "examples/rust/ATTRIBUTION.md": {
+      "sha256": "5b6189efb1c74b555afe568e21b196e29d56e42ceadffe295e1858df9557ade7",
+      "size": 3798
+    },
+    "examples/rust/Cargo.toml": {
+      "sha256": "9d03d73274fc1354819afc3be783c730a0a445e14e255d3d2a1335a5ef7cd613",
+      "size": 116
+    },
+    "examples/rust/LICENSE": {
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size": 11357
+    },
+    "examples/rust/OPEN_CANOPY_CONTRACT.md": {
+      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
+      "size": 5011
+    },
+    "examples/rust/src/main.rs": {
+      "sha256": "2bf2e26cb433cfa1931216292189b758897c5853f53fd6c96ec4a4d041b01b28",
+      "size": 198
+    },
+    "include/vanta/sdk/plugin_abi.h": {
+      "sha256": "f5d3f21653af25fbc57b99d3f72a0dd4316ab6ab65f9f86b9632cbc0bb4fa0d0",
+      "size": 1759
+    },
+    "include/vanta/sdk/plugin_services.h": {
+      "sha256": "74f048b7154cdc8e39dcc79a50c7ecd2c07198c49801b9734fee4c30e43d9dbb",
+      "size": 5771
+    },
+    "include/vanta/sdk/public_services.h": {
+      "sha256": "d3ed72e0fec94dcb016266f850580734c9b098957aa9349f98fd492e5fda025f",
+      "size": 1132
+    },
+    "LICENSE": {
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size": 11357
+    },
+    "OPEN_CANOPY_CONTRACT.md": {
+      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
+      "size": 5011
+    },
+    "packages/vanta-cpp/ATTRIBUTION.md": {
+      "sha256": "5b6189efb1c74b555afe568e21b196e29d56e42ceadffe295e1858df9557ade7",
+      "size": 3798
+    },
+    "packages/vanta-cpp/cmake/VantaGame.cmake": {
+      "sha256": "f6e53284e70c65dd20f19fa415e3b828671198de226e265a858f94732f114ced",
+      "size": 535
+    },
+    "packages/vanta-cpp/include/vanta/game.hpp": {
+      "sha256": "5543433c705cde7792de2e0ff94c091f43768c1d92604ee4c7ccdc2c916b882a",
+      "size": 51
+    },
+    "packages/vanta-cpp/include/vanta/local_services.hpp": {
+      "sha256": "2ce417f77de6d937e6e154ad508a3e4f78fe9c6dec781c283b24364627773653",
+      "size": 1514
+    },
+    "packages/vanta-cpp/LICENSE": {
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size": 11357
+    },
+    "packages/vanta-cpp/OPEN_CANOPY_CONTRACT.md": {
+      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
+      "size": 5011
+    },
+    "packages/vanta-dotnet/src/Vanta.Game/ATTRIBUTION.md": {
+      "sha256": "5b6189efb1c74b555afe568e21b196e29d56e42ceadffe295e1858df9557ade7",
+      "size": 3798
+    },
+    "packages/vanta-dotnet/src/Vanta.Game/LICENSE": {
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size": 11357
+    },
+    "packages/vanta-dotnet/src/Vanta.Game/LocalServices.cs": {
+      "sha256": "43ad66da86ba2857c700ba7a0a6881b833d4c3dcf3eec3a8d32b27193b6a0c83",
+      "size": 991
+    },
+    "packages/vanta-dotnet/src/Vanta.Game/NativeClient.cs": {
+      "sha256": "7aca9fb44bbec46b6212dc05bde25f9775ed5784641d545afc2822e2536a9bdc",
+      "size": 1403
+    },
+    "packages/vanta-dotnet/src/Vanta.Game/OPEN_CANOPY_CONTRACT.md": {
+      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
+      "size": 5011
+    },
+    "packages/vanta-dotnet/src/Vanta.Game/Vanta.Game.csproj": {
+      "sha256": "334708fec01210729dc64343e7c8341d40bd0f35591c73206c808da326eec52f",
+      "size": 920
+    },
+    "packages/vanta-dotnet/src/Vanta.Interop/Abi.cs": {
+      "sha256": "1e057ce3850d48785ae08c03956b3f22e369ae8eeabb0396b73c3cfdabef2e51",
+      "size": 304
+    },
+    "packages/vanta-dotnet/src/Vanta.Interop/ATTRIBUTION.md": {
+      "sha256": "5b6189efb1c74b555afe568e21b196e29d56e42ceadffe295e1858df9557ade7",
+      "size": 3798
+    },
+    "packages/vanta-dotnet/src/Vanta.Interop/LICENSE": {
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size": 11357
+    },
+    "packages/vanta-dotnet/src/Vanta.Interop/OPEN_CANOPY_CONTRACT.md": {
+      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
+      "size": 5011
+    },
+    "packages/vanta-dotnet/src/Vanta.Interop/Vanta.Interop.csproj": {
+      "sha256": "b49db668b22b63a47f359b4e98766fd9bbca8ee7bbbcdecd547e2300327f721c",
+      "size": 799
+    },
+    "packages/vanta-python/ATTRIBUTION.md": {
+      "sha256": "5b6189efb1c74b555afe568e21b196e29d56e42ceadffe295e1858df9557ade7",
+      "size": 3798
+    },
+    "packages/vanta-python/LICENSE": {
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size": 11357
+    },
+    "packages/vanta-python/OPEN_CANOPY_CONTRACT.md": {
+      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
+      "size": 5011
+    },
+    "packages/vanta-python/pyproject.toml": {
+      "sha256": "b23f52db7abe2df02fe3c065a802554cae6cd4969e30eb9e4f9d7f9f7532b572",
+      "size": 458
+    },
+    "packages/vanta-python/vanta/__init__.py": {
+      "sha256": "781613e0bb9705cecaabb2398eb3764ef1b50d88af1e58461642bc423b81fc7a",
+      "size": 2732
+    },
+    "packages/vanta-rs/ATTRIBUTION.md": {
+      "sha256": "5b6189efb1c74b555afe568e21b196e29d56e42ceadffe295e1858df9557ade7",
+      "size": 3798
+    },
+    "packages/vanta-rs/Cargo.lock": {
+      "sha256": "4d1c68aa03aaeb966cb67c655fd36a890006db53a80fae1b580506a6d888ae24",
+      "size": 347
+    },
+    "packages/vanta-rs/Cargo.toml": {
+      "sha256": "68a8b21c7eccd8ed5ae661730ebe54353824d9fde1e97f22a7cfdd62908afde9",
+      "size": 79
+    },
+    "packages/vanta-rs/LICENSE": {
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size": 11357
+    },
+    "packages/vanta-rs/OPEN_CANOPY_CONTRACT.md": {
+      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
+      "size": 5011
+    },
+    "packages/vanta-rs/vanta/ATTRIBUTION.md": {
+      "sha256": "5b6189efb1c74b555afe568e21b196e29d56e42ceadffe295e1858df9557ade7",
+      "size": 3798
+    },
+    "packages/vanta-rs/vanta/Cargo.toml": {
+      "sha256": "02dd40c4fe36a69409c9bb56b7757efd4236f690060399c2894482a68d859fda",
+      "size": 157
+    },
+    "packages/vanta-rs/vanta/LICENSE": {
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size": 11357
+    },
+    "packages/vanta-rs/vanta/OPEN_CANOPY_CONTRACT.md": {
+      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
+      "size": 5011
+    },
+    "packages/vanta-rs/vanta/src/lib.rs": {
+      "sha256": "cedf89fecb93bf58f5622075fb2058035c9dc36c96d5cd597899d0a4ebf6f159",
+      "size": 3109
+    },
+    "packages/vanta-rs/vanta-module/ATTRIBUTION.md": {
+      "sha256": "5b6189efb1c74b555afe568e21b196e29d56e42ceadffe295e1858df9557ade7",
+      "size": 3798
+    },
+    "packages/vanta-rs/vanta-module/Cargo.toml": {
+      "sha256": "d87c8c370180558a90d1a36f5cac8b861322b03c7d7590286795784ffe075bd4",
+      "size": 199
+    },
+    "packages/vanta-rs/vanta-module/LICENSE": {
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size": 11357
+    },
+    "packages/vanta-rs/vanta-module/OPEN_CANOPY_CONTRACT.md": {
+      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
+      "size": 5011
+    },
+    "packages/vanta-rs/vanta-module/src/lib.rs": {
+      "sha256": "9e7c531495f4c86996b47e91497675005eb93a06e13412b0221cbaa5584c0155",
+      "size": 949
+    },
+    "packages/vanta-rs/vanta-sys/ATTRIBUTION.md": {
+      "sha256": "5b6189efb1c74b555afe568e21b196e29d56e42ceadffe295e1858df9557ade7",
+      "size": 3798
+    },
+    "packages/vanta-rs/vanta-sys/Cargo.toml": {
+      "sha256": "10210fcc8fdee02fc8e03ef44d32c9f42614c49150e42d880d50e098373c2210",
+      "size": 174
+    },
+    "packages/vanta-rs/vanta-sys/LICENSE": {
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size": 11357
+    },
+    "packages/vanta-rs/vanta-sys/OPEN_CANOPY_CONTRACT.md": {
+      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
+      "size": 5011
+    },
+    "packages/vanta-rs/vanta-sys/src/lib.rs": {
+      "sha256": "ef47df584aaf7963aec3bc8756f0a75a1a23ec3deda5615a771f84a2a79b9e54",
+      "size": 294
+    },
+    "PUBLIC-BOUNDARY-STATUS.md": {
+      "sha256": "e27d7a576f8c359bfc8395b3a39bbf224b9eae5d23e73e6620f4aba4c7ea0990",
+      "size": 1193
+    },
+    "README.md": {
+      "sha256": "72cc95fa14c68ea670508a3d7b0a5b5f3f01a33fd446e790dfb3c9df3631c427",
+      "size": 1183
+    },
+    "SERVICE_TRANSPORT.md": {
+      "sha256": "ed016a572414fcbd096b1d78b65dd90fb86f923c7e1e883c8bce8126ff833067",
+      "size": 319
+    },
+    "templates/cpp-game/ATTRIBUTION.md": {
+      "sha256": "5b6189efb1c74b555afe568e21b196e29d56e42ceadffe295e1858df9557ade7",
+      "size": 3798
+    },
+    "templates/cpp-game/CMakeLists.txt": {
+      "sha256": "5f5e1a6b4b11fb2850f04921c1a846988c2b061ab1069138648d788331aa1d43",
+      "size": 827
+    },
+    "templates/cpp-game/LICENSE": {
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size": 11357
+    },
+    "templates/cpp-game/main.cpp": {
+      "sha256": "d8a59e4f245df3b93bedd915d227b137c78f655ec714b525b0ca6695d8f71a59",
+      "size": 342
+    },
+    "templates/cpp-game/OPEN_CANOPY_CONTRACT.md": {
+      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
+      "size": 5011
+    },
+    "templates/python-game/ATTRIBUTION.md": {
+      "sha256": "5b6189efb1c74b555afe568e21b196e29d56e42ceadffe295e1858df9557ade7",
+      "size": 3798
+    },
+    "templates/python-game/game.py": {
+      "sha256": "7263623b531b170529ffd811fd3e5e10ea545b4f3bab0528d6434cf499857985",
+      "size": 385
+    },
+    "templates/python-game/LICENSE": {
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size": 11357
+    },
+    "templates/python-game/main.py": {
+      "sha256": "fd4c888804a57a3ca369caab72250f3359b15986fbb259a3418dc97b2927bdf6",
+      "size": 500
+    },
+    "templates/python-game/OPEN_CANOPY_CONTRACT.md": {
+      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
+      "size": 5011
+    },
+    "tests/local_services_tests.cpp": {
+      "sha256": "cb043e800769cee8df4774f219a6b136c73c3f21b7b5ec8ea6aeacd3cb12f236",
+      "size": 834
+    },
+    "tools/package_bindings.py": {
+      "sha256": "240762aa3185b2953f29e80e076ccbbf0d29110c3374d37e4ede6fcdd7e05602",
+      "size": 7945
+    },
+    "VantaSDKConfig.cmake.in": {
+      "sha256": "5091bc44cdd3c8cc422431c38bd4a2fbab1b682f7e649ae58380cf0d768b8639",
+      "size": 268
+    }
+  },
+  "license": "Apache-2.0",
+  "license_grant": true
+}

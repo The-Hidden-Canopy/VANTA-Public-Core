@@ -1,0 +1,50 @@
+cmake_minimum_required(VERSION 3.25)
+project(VantaUiModels VERSION 0.1.0 LANGUAGES CXX)
+include(CTest)
+include(GNUInstallDirs)
+include(CMakePackageConfigHelpers)
+if(NOT TARGET VantaUtilities::Utilities)
+  find_package(VantaUtilities 0.1 CONFIG REQUIRED)
+endif()
+add_library(vanta_ui_models STATIC src/primitives.cpp src/runtime.cpp src/accessibility.cpp
+  src/docking.cpp src/theme.cpp src/text_shaping.cpp)
+add_library(VantaUiModels::Models ALIAS vanta_ui_models)
+set_target_properties(vanta_ui_models PROPERTIES EXPORT_NAME Models)
+target_compile_features(vanta_ui_models PUBLIC cxx_std_20)
+target_include_directories(vanta_ui_models PUBLIC $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include> $<INSTALL_INTERFACE:${CMAKE_INSTALL_INCLUDEDIR}>)
+target_link_libraries(vanta_ui_models PUBLIC VantaUtilities::Utilities)
+if(MSVC)
+  target_compile_options(vanta_ui_models PUBLIC /utf-8)
+endif()
+if(BUILD_TESTING)
+  foreach(test IN ITEMS ui_runtime ui_docking_text ui_appearance ui_primitives ui_support)
+    add_executable(${test} tests/${test}_tests.cpp)
+    target_link_libraries(${test} PRIVATE VantaUiModels::Models)
+    add_test(NAME ${test} COMMAND ${test})
+  endforeach()
+  file(GLOB public_headers RELATIVE "${CMAKE_CURRENT_SOURCE_DIR}/include" "${CMAKE_CURRENT_SOURCE_DIR}/include/vanta/ui/*.hpp")
+  set(check_sources)
+  foreach(header IN LISTS public_headers)
+    string(MAKE_C_IDENTIFIER "${header}" header_id)
+    set(check "${CMAKE_CURRENT_BINARY_DIR}/header_checks/${header_id}.cpp")
+    file(WRITE "${check}" "#include \"${header}\"\n")
+    list(APPEND check_sources "${check}")
+  endforeach()
+  add_library(ui_header_checks OBJECT ${check_sources})
+  target_link_libraries(ui_header_checks PRIVATE VantaUiModels::Models)
+endif()
+install(TARGETS vanta_ui_models EXPORT VantaUiModelsTargets ARCHIVE DESTINATION ${CMAKE_INSTALL_LIBDIR})
+install(DIRECTORY include/ DESTINATION ${CMAKE_INSTALL_INCLUDEDIR})
+install(EXPORT VantaUiModelsTargets NAMESPACE VantaUiModels:: DESTINATION ${CMAKE_INSTALL_LIBDIR}/cmake/VantaUiModels)
+configure_package_config_file(cmake/VantaUiModelsConfig.cmake.in ${CMAKE_CURRENT_BINARY_DIR}/VantaUiModelsConfig.cmake INSTALL_DESTINATION ${CMAKE_INSTALL_LIBDIR}/cmake/VantaUiModels)
+write_basic_package_version_file(${CMAKE_CURRENT_BINARY_DIR}/VantaUiModelsConfigVersion.cmake VERSION ${PROJECT_VERSION} COMPATIBILITY SameMajorVersion)
+install(FILES ${CMAKE_CURRENT_BINARY_DIR}/VantaUiModelsConfig.cmake ${CMAKE_CURRENT_BINARY_DIR}/VantaUiModelsConfigVersion.cmake DESTINATION ${CMAKE_INSTALL_LIBDIR}/cmake/VantaUiModels)
+
+# BEGIN VANTA_PUBLIC_LEGAL
+install(FILES
+  "${CMAKE_CURRENT_SOURCE_DIR}/LICENSE"
+  "${CMAKE_CURRENT_SOURCE_DIR}/OPEN_CANOPY_CONTRACT.md"
+  "${CMAKE_CURRENT_SOURCE_DIR}/ATTRIBUTION.md"
+  DESTINATION "${CMAKE_INSTALL_DATADIR}/vanta-ui-models/legal"
+  COMPONENT vanta_legal)
+# END VANTA_PUBLIC_LEGAL
