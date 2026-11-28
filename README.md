@@ -9,6 +9,18 @@ baseline that people can extend. The requested 7.5-10% scope is a size guideline
 not a disclosure guarantee or a measured claim. Source is not padded to reach a
 line target; the manifest records the actual counts and their definitions.
 
+## VANTA Alpha v0.1 and Public Core
+
+The VANTA desktop Alpha v0.1 is targeted for December 11, 2026. It is a
+separate distribution from this Apache-2.0 source candidate. The Public Core
+and its standalone SDK remain available for independent use and extension.
+The initial desktop alpha is planned as an ordinary local runtime: optional
+separately licensed runtime providers are not part of its default package.
+Additional provider builds may be offered separately over time when ready.
+The public SDK is not a promise of ABI compatibility with the internal engine,
+and does not require or expose the internal implementation. The desktop alpha
+and Public Core have separate acceptance and publication status.
+
 ## Included packages
 
 - Foundation: byte codecs, basic math, typed handles, SHA-256, status values,
