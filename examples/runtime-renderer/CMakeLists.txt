@@ -9,8 +9,17 @@ target_link_libraries(vanta_public_core_demo PRIVATE VantaPublicCore::Core)
 if(BUILD_TESTING)
   add_test(NAME public_core_end_to_end COMMAND vanta_public_core_demo)
 endif()
+option(VANTA_PUBLIC_BUILD_NATIVE_PREVIEW "Build the optional native Windows public renderer preview" OFF)
+if(WIN32 AND VANTA_PUBLIC_BUILD_NATIVE_PREVIEW)
+  add_executable(vanta_public_core_preview WIN32 preview_win32.cpp)
+  target_link_libraries(vanta_public_core_preview PRIVATE VantaPublicCore::Core user32 gdi32)
+  if(BUILD_TESTING)
+    add_test(NAME public_core_native_preview COMMAND vanta_public_core_preview --self-test)
+  endif()
+endif()
+
 if(NOT CMAKE_SOURCE_DIR STREQUAL CMAKE_CURRENT_SOURCE_DIR)
   include(GNUInstallDirs)
-  install(FILES LICENSE OPEN_CANOPY_CONTRACT.md ATTRIBUTION.md CMakeLists.txt main.cpp README.md
+  install(FILES LICENSE OPEN_CANOPY_CONTRACT.md ATTRIBUTION.md CMakeLists.txt main.cpp preview_win32.cpp README.md
     DESTINATION ${CMAKE_INSTALL_DATADIR}/vanta-public-core/examples/runtime-renderer)
 endif()

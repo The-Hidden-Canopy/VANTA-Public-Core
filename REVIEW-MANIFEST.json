@@ -61,7 +61,7 @@
       "code_lines_including_tests": 844
     }
   },
-  "file_count_excluding_this_manifest": 385,
+  "file_count_excluding_this_manifest": 386,
   "files": {
     ".gitignore": {
       "sha256": "4c82dcc9f19ab4dbfaf964c4a9135a10ca910ec4584e1ba2d5145d1f7e45d1d8",
@@ -73,20 +73,60 @@
       "bytes": 3798,
       "physical_lines": 64
     },
+    "CMakeLists.txt": {
+      "sha256": "793ffb985e43b61ebf950eaadaf35bd857323c5ff7e8f8ff2031b4535746e353",
+      "bytes": 1896,
+      "physical_lines": 40
+    },
+    "LICENSE": {
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "bytes": 11357,
+      "physical_lines": 201
+    },
+    "OPEN_CANOPY_CONTRACT.md": {
+      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
+      "bytes": 5011,
+      "physical_lines": 102
+    },
+    "README.md": {
+      "sha256": "1774bea3a6b1d556acee197851a6a7c6703abd5db26a5e46918fcd3a849160f9",
+      "bytes": 10013,
+      "physical_lines": 154
+    },
+    "VERIFICATION.md": {
+      "sha256": "a40fd31f814ece7c8c5ee763d3327ca258ed3b1b78543098a4175bc6d3d31f35",
+      "bytes": 16065,
+      "physical_lines": 254
+    },
     "audio/ATTRIBUTION.md": {
       "sha256": "5b6189efb1c74b555afe568e21b196e29d56e42ceadffe295e1858df9557ade7",
       "bytes": 3798,
       "physical_lines": 64
     },
-    "audio/cmake/VantaPublicAudioConfig.cmake.in": {
-      "sha256": "653c93abca642df974c112fa2bfc10ab367a5eacbb973487493e1c11946ffae3",
-      "bytes": 207,
-      "physical_lines": 5
-    },
     "audio/CMakeLists.txt": {
       "sha256": "526d9a7a86e014ca1bf16a52ea95ba8e5f3c877dceaf0fdfff7eed9f733b674a",
       "bytes": 3191,
       "physical_lines": 58
+    },
+    "audio/LICENSE": {
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "bytes": 11357,
+      "physical_lines": 201
+    },
+    "audio/OPEN_CANOPY_CONTRACT.md": {
+      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
+      "bytes": 5011,
+      "physical_lines": 102
+    },
+    "audio/README.md": {
+      "sha256": "59e729063c60d819868f6a27f2cc186ac7172d8fc9e4052d3e74e66f1589b4b0",
+      "bytes": 6500,
+      "physical_lines": 101
+    },
+    "audio/cmake/VantaPublicAudioConfig.cmake.in": {
+      "sha256": "653c93abca642df974c112fa2bfc10ab367a5eacbb973487493e1c11946ffae3",
+      "bytes": 207,
+      "physical_lines": 5
     },
     "audio/examples/ATTRIBUTION.md": {
       "sha256": "5b6189efb1c74b555afe568e21b196e29d56e42ceadffe295e1858df9557ade7",
@@ -103,15 +143,15 @@
       "bytes": 11357,
       "physical_lines": 201
     },
-    "audio/examples/main.cpp": {
-      "sha256": "c4f40e02c38cd0b22f63c451e8bd948969380ffe48fb21494c83e0d29b8d5056",
-      "bytes": 6204,
-      "physical_lines": 108
-    },
     "audio/examples/OPEN_CANOPY_CONTRACT.md": {
       "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
       "bytes": 5011,
       "physical_lines": 102
+    },
+    "audio/examples/main.cpp": {
+      "sha256": "c4f40e02c38cd0b22f63c451e8bd948969380ffe48fb21494c83e0d29b8d5056",
+      "bytes": 6204,
+      "physical_lines": 108
     },
     "audio/include/vanta/public_audio/audio.hpp": {
       "sha256": "4f0dd597de5df283c234b0e1da36792235f8799904c2a176d6703235ded7e034",
@@ -122,21 +162,6 @@
       "sha256": "49664f59b07bf76cc0cf14eeddae815c87302b97be48a48fcc6e239d21bf90f1",
       "bytes": 1757,
       "physical_lines": 39
-    },
-    "audio/LICENSE": {
-      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
-      "bytes": 11357,
-      "physical_lines": 201
-    },
-    "audio/OPEN_CANOPY_CONTRACT.md": {
-      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
-      "bytes": 5011,
-      "physical_lines": 102
-    },
-    "audio/README.md": {
-      "sha256": "59e729063c60d819868f6a27f2cc186ac7172d8fc9e4052d3e74e66f1589b4b0",
-      "bytes": 6500,
-      "physical_lines": 101
     },
     "audio/src/audio.cpp": {
       "sha256": "e76aa137f4b50e53032208f9de3132b63337732937f875d5c96dc5dd3cd26739",
@@ -173,25 +198,35 @@
       "bytes": 253,
       "physical_lines": 6
     },
-    "CMakeLists.txt": {
-      "sha256": "793ffb985e43b61ebf950eaadaf35bd857323c5ff7e8f8ff2031b4535746e353",
-      "bytes": 1896,
-      "physical_lines": 40
-    },
     "examples/audio-renderer/ATTRIBUTION.md": {
       "sha256": "5b6189efb1c74b555afe568e21b196e29d56e42ceadffe295e1858df9557ade7",
       "bytes": 3798,
       "physical_lines": 64
     },
-    "examples/audio-renderer/cmake/VantaPublicAudioRenderConfig.cmake.in": {
-      "sha256": "8eb67f9656b848a629875601bf97fefc51fc81dc149423eccfee9fbe01cdc06e",
-      "bytes": 265,
-      "physical_lines": 6
-    },
     "examples/audio-renderer/CMakeLists.txt": {
       "sha256": "65dbcb3ba0a24c87656cb49f976694ad80f9a355db2c104e391846f11dbf8c9c",
       "bytes": 4900,
       "physical_lines": 71
+    },
+    "examples/audio-renderer/LICENSE": {
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "bytes": 11357,
+      "physical_lines": 201
+    },
+    "examples/audio-renderer/OPEN_CANOPY_CONTRACT.md": {
+      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
+      "bytes": 5011,
+      "physical_lines": 102
+    },
+    "examples/audio-renderer/README.md": {
+      "sha256": "f35a8e4456efdd1353edde987641a5fcc72bc14c77b44934a937a3ba708fe0fe",
+      "bytes": 9869,
+      "physical_lines": 167
+    },
+    "examples/audio-renderer/cmake/VantaPublicAudioRenderConfig.cmake.in": {
+      "sha256": "8eb67f9656b848a629875601bf97fefc51fc81dc149423eccfee9fbe01cdc06e",
+      "bytes": 265,
+      "physical_lines": 6
     },
     "examples/audio-renderer/coordinator_demo.cpp": {
       "sha256": "11f59dd07e65b2f5d43521a901ac6290bbb0a13c1e5a78c4c5b278003d7bf8e7",
@@ -213,20 +248,10 @@
       "bytes": 6268,
       "physical_lines": 128
     },
-    "examples/audio-renderer/LICENSE": {
-      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
-      "bytes": 11357,
-      "physical_lines": 201
-    },
     "examples/audio-renderer/main.cpp": {
       "sha256": "d01cc5464a7516872d38349db109a91b6369c8c50adf2fc79f1d770e660c16a9",
       "bytes": 1768,
       "physical_lines": 29
-    },
-    "examples/audio-renderer/OPEN_CANOPY_CONTRACT.md": {
-      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
-      "bytes": 5011,
-      "physical_lines": 102
     },
     "examples/audio-renderer/output_integration_tests.cpp": {
       "sha256": "befa9d70caf76636dc2820bb85b9692801e26f329afd9e6e0016033c1ad5cece",
@@ -237,11 +262,6 @@
       "sha256": "f8b9133ee86af09297e02d765370dbaf73e3c6593d53a14f2fb4074b4eb9b66a",
       "bytes": 10365,
       "physical_lines": 148
-    },
-    "examples/audio-renderer/README.md": {
-      "sha256": "f35a8e4456efdd1353edde987641a5fcc72bc14c77b44934a937a3ba708fe0fe",
-      "bytes": 9869,
-      "physical_lines": 167
     },
     "examples/audio-renderer/support.hpp": {
       "sha256": "3a0e34f78a09903604d3750bb5bab593fcc3e91f5384debb866f1be1d8945f73",
@@ -268,15 +288,15 @@
       "bytes": 11357,
       "physical_lines": 201
     },
-    "examples/installed-consumer/main.cpp": {
-      "sha256": "9592859a32b8340fd3236951ba25e2bc61c8c57614e0ff82bcd0640b4ba0ce9c",
-      "bytes": 927,
-      "physical_lines": 20
-    },
     "examples/installed-consumer/OPEN_CANOPY_CONTRACT.md": {
       "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
       "bytes": 5011,
       "physical_lines": 102
+    },
+    "examples/installed-consumer/main.cpp": {
+      "sha256": "9592859a32b8340fd3236951ba25e2bc61c8c57614e0ff82bcd0640b4ba0ce9c",
+      "bytes": 927,
+      "physical_lines": 20
     },
     "examples/runtime-renderer/ATTRIBUTION.md": {
       "sha256": "5b6189efb1c74b555afe568e21b196e29d56e42ceadffe295e1858df9557ade7",
@@ -284,19 +304,14 @@
       "physical_lines": 64
     },
     "examples/runtime-renderer/CMakeLists.txt": {
-      "sha256": "28ea1bd1a3fa0348099181c557773b436ac7df0a1d9da607193e8224a84ce081",
-      "bytes": 714,
-      "physical_lines": 16
+      "sha256": "63c6afa773d1c5d71d1a9a9512c41f7be899aea776c2034993d0084852dca345",
+      "bytes": 1179,
+      "physical_lines": 25
     },
     "examples/runtime-renderer/LICENSE": {
       "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
       "bytes": 11357,
       "physical_lines": 201
-    },
-    "examples/runtime-renderer/main.cpp": {
-      "sha256": "e9b2a188f4f59b1785f359a409a0a1d8bbcd10164bff573d31c4a00a71e99090",
-      "bytes": 10541,
-      "physical_lines": 196
     },
     "examples/runtime-renderer/OPEN_CANOPY_CONTRACT.md": {
       "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
@@ -304,19 +319,24 @@
       "physical_lines": 102
     },
     "examples/runtime-renderer/README.md": {
-      "sha256": "13e6ecec2d6e59b3c7b07f1712391c141e70475b3f7f113dab81f8eb190b22ba",
-      "bytes": 1765,
-      "physical_lines": 28
+      "sha256": "60f3a6745ba3de8402638f3ce6f662901ae3b516ec7cdd39fefcadc2ea4acdf9",
+      "bytes": 2762,
+      "physical_lines": 45
+    },
+    "examples/runtime-renderer/main.cpp": {
+      "sha256": "e9b2a188f4f59b1785f359a409a0a1d8bbcd10164bff573d31c4a00a71e99090",
+      "bytes": 10541,
+      "physical_lines": 196
+    },
+    "examples/runtime-renderer/preview_win32.cpp": {
+      "sha256": "b3ff495e2410054566f23b9e0bbb070a5dd5baaaf01d0b982c8bb715ee94c68c",
+      "bytes": 6738,
+      "physical_lines": 167
     },
     "formats/ATTRIBUTION.md": {
       "sha256": "5b6189efb1c74b555afe568e21b196e29d56e42ceadffe295e1858df9557ade7",
       "bytes": 3798,
       "physical_lines": 64
-    },
-    "formats/cmake/VantaFormatsConfig.cmake.in": {
-      "sha256": "52c02cf21ecb3b6ee7e681ff52b4ae60892cc878b66288027d596e70625347c0",
-      "bytes": 121,
-      "physical_lines": 3
     },
     "formats/CMakeLists.txt": {
       "sha256": "d49675ecfd1926b59266e97b5b67eb83d0420bc63b83175c691e1bb273c74f26",
@@ -327,6 +347,31 @@
       "sha256": "481aed94b17b42d36fe9f10ccd987e1199d2469b1a86ca5bbf80c88e58bf9e0f",
       "bytes": 1128,
       "physical_lines": 18
+    },
+    "formats/LICENSE": {
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "bytes": 11357,
+      "physical_lines": 201
+    },
+    "formats/OPEN_CANOPY_CONTRACT.md": {
+      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
+      "bytes": 5011,
+      "physical_lines": 102
+    },
+    "formats/README.md": {
+      "sha256": "b28bdcf653d1b67a0e6f3a799d1b00c7127f47e366210a1097466f0bf0780452",
+      "bytes": 8642,
+      "physical_lines": 143
+    },
+    "formats/WAVEFRONT-RECORDS.md": {
+      "sha256": "4675171a1cccf06568af033441d4ae8e9993f07e9f8e136cb0b825e4653dcfce",
+      "bytes": 3599,
+      "physical_lines": 55
+    },
+    "formats/cmake/VantaFormatsConfig.cmake.in": {
+      "sha256": "52c02cf21ecb3b6ee7e681ff52b4ae60892cc878b66288027d596e70625347c0",
+      "bytes": 121,
+      "physical_lines": 3
     },
     "formats/include/vanta/audio/bwf_metadata.hpp": {
       "sha256": "d26e826349e74a24123b9e5cf1e024fd77bdf981741d58060a81fb2a73801ab2",
@@ -387,21 +432,6 @@
       "sha256": "207fd05d28bf0b47bf0bf564c9df33e77c0bb18eaf4400f1130f7f6ddaa33119",
       "bytes": 6198,
       "physical_lines": 165
-    },
-    "formats/LICENSE": {
-      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
-      "bytes": 11357,
-      "physical_lines": 201
-    },
-    "formats/OPEN_CANOPY_CONTRACT.md": {
-      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
-      "bytes": 5011,
-      "physical_lines": 102
-    },
-    "formats/README.md": {
-      "sha256": "b28bdcf653d1b67a0e6f3a799d1b00c7127f47e366210a1097466f0bf0780452",
-      "bytes": 8642,
-      "physical_lines": 143
     },
     "formats/src/bwf_metadata.cpp": {
       "sha256": "8fe1a72aca4657898fb75f3c5e019352d34ed6b3bc0d308ada13b9d99a2378a2",
@@ -538,15 +568,30 @@
       "bytes": 2905,
       "physical_lines": 52
     },
-    "formats/WAVEFRONT-RECORDS.md": {
-      "sha256": "4675171a1cccf06568af033441d4ae8e9993f07e9f8e136cb0b825e4653dcfce",
-      "bytes": 3599,
-      "physical_lines": 55
-    },
     "foundation/ATTRIBUTION.md": {
       "sha256": "5b6189efb1c74b555afe568e21b196e29d56e42ceadffe295e1858df9557ade7",
       "bytes": 3798,
       "physical_lines": 64
+    },
+    "foundation/CMakeLists.txt": {
+      "sha256": "649c9d33ac62978adde52ea7ea56c2b1f6436617aa085718a7f780c77636f8c3",
+      "bytes": 3767,
+      "physical_lines": 65
+    },
+    "foundation/LICENSE": {
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "bytes": 11357,
+      "physical_lines": 201
+    },
+    "foundation/OPEN_CANOPY_CONTRACT.md": {
+      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
+      "bytes": 5011,
+      "physical_lines": 102
+    },
+    "foundation/README.md": {
+      "sha256": "54bff290f184178346cdf14f40a57d8ecf883df79e0154e379f53d4696acd807",
+      "bytes": 4325,
+      "physical_lines": 72
     },
     "foundation/cmake/VantaFoundationConfig.cmake.in": {
       "sha256": "65986e612a85dc95e26a88fd3d5e4cf6a2455d285158a523620d4939e204d04f",
@@ -557,11 +602,6 @@
       "sha256": "0b35baeeaef86c972bb8cd5c809ecba58e99c595adfbe68f010300ee70399717",
       "bytes": 1116,
       "physical_lines": 25
-    },
-    "foundation/CMakeLists.txt": {
-      "sha256": "649c9d33ac62978adde52ea7ea56c2b1f6436617aa085718a7f780c77636f8c3",
-      "bytes": 3767,
-      "physical_lines": 65
     },
     "foundation/include/vanta/core/byte_codec.hpp": {
       "sha256": "ebc1e5f56fdef55990688703bbf4eb50af98242e4be9abbbca1c792de6b249ae",
@@ -643,21 +683,6 @@
       "bytes": 1461,
       "physical_lines": 32
     },
-    "foundation/LICENSE": {
-      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
-      "bytes": 11357,
-      "physical_lines": 201
-    },
-    "foundation/OPEN_CANOPY_CONTRACT.md": {
-      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
-      "bytes": 5011,
-      "physical_lines": 102
-    },
-    "foundation/README.md": {
-      "sha256": "54bff290f184178346cdf14f40a57d8ecf883df79e0154e379f53d4696acd807",
-      "bytes": 4325,
-      "physical_lines": 72
-    },
     "foundation/src/platform/common/clock.cpp": {
       "sha256": "c0cf7d43757e38c421b37aa25b57b92e00d4d575fa22328cdb22f064bfd33710",
       "bytes": 2281,
@@ -733,35 +758,35 @@
       "bytes": 1190,
       "physical_lines": 24
     },
-    "LICENSE": {
-      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
-      "bytes": 11357,
-      "physical_lines": 201
-    },
-    "OPEN_CANOPY_CONTRACT.md": {
-      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
-      "bytes": 5011,
-      "physical_lines": 102
-    },
-    "README.md": {
-      "sha256": "a1e74c58c3479007df656153b814ba5607c043185c84dc76fa5e00e64407a018",
-      "bytes": 9853,
-      "physical_lines": 154
-    },
     "renderer/ATTRIBUTION.md": {
       "sha256": "5b6189efb1c74b555afe568e21b196e29d56e42ceadffe295e1858df9557ade7",
       "bytes": 3798,
       "physical_lines": 64
     },
-    "renderer/cmake/VantaPublicRendererConfig.cmake.in": {
-      "sha256": "862ca278215f379efc0d5b86f5f77f9a24f5e2c4d9147362fa753e0d2baf9798",
-      "bytes": 255,
-      "physical_lines": 6
-    },
     "renderer/CMakeLists.txt": {
       "sha256": "5a68edeb26a3a72866b49b367ef380bf6f3256bb2b68691e4532d23e441ff6c0",
       "bytes": 4527,
       "physical_lines": 72
+    },
+    "renderer/LICENSE": {
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "bytes": 11357,
+      "physical_lines": 201
+    },
+    "renderer/OPEN_CANOPY_CONTRACT.md": {
+      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
+      "bytes": 5011,
+      "physical_lines": 102
+    },
+    "renderer/README.md": {
+      "sha256": "11da127d75bb48ef76c17103abc1cd594f65ed2a70184c6c479d010b70e3707e",
+      "bytes": 8606,
+      "physical_lines": 136
+    },
+    "renderer/cmake/VantaPublicRendererConfig.cmake.in": {
+      "sha256": "862ca278215f379efc0d5b86f5f77f9a24f5e2c4d9147362fa753e0d2baf9798",
+      "bytes": 255,
+      "physical_lines": 6
     },
     "renderer/examples/ATTRIBUTION.md": {
       "sha256": "5b6189efb1c74b555afe568e21b196e29d56e42ceadffe295e1858df9557ade7",
@@ -778,15 +803,15 @@
       "bytes": 11357,
       "physical_lines": 201
     },
-    "renderer/examples/main.cpp": {
-      "sha256": "9c3ea06c8de160a76cc5195e2bc8a6d3aa730dfc00a3a705ff40b024ba8f7bff",
-      "bytes": 3777,
-      "physical_lines": 57
-    },
     "renderer/examples/OPEN_CANOPY_CONTRACT.md": {
       "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
       "bytes": 5011,
       "physical_lines": 102
+    },
+    "renderer/examples/main.cpp": {
+      "sha256": "9c3ea06c8de160a76cc5195e2bc8a6d3aa730dfc00a3a705ff40b024ba8f7bff",
+      "bytes": 3777,
+      "physical_lines": 57
     },
     "renderer/include/vanta/public_renderer/frame_runner.hpp": {
       "sha256": "9c976b734a82a6cbc2957306a4e7e76530a1dd98f36a3a74d4c0a3498a653064",
@@ -802,21 +827,6 @@
       "sha256": "de92fa814a7ed0e8329f6f436560c99de9ce964d5992523f9640b7f20fb7f7e4",
       "bytes": 6608,
       "physical_lines": 148
-    },
-    "renderer/LICENSE": {
-      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
-      "bytes": 11357,
-      "physical_lines": 201
-    },
-    "renderer/OPEN_CANOPY_CONTRACT.md": {
-      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
-      "bytes": 5011,
-      "physical_lines": 102
-    },
-    "renderer/README.md": {
-      "sha256": "11da127d75bb48ef76c17103abc1cd594f65ed2a70184c6c479d010b70e3707e",
-      "bytes": 8606,
-      "physical_lines": 136
     },
     "renderer/src/frame_runner.cpp": {
       "sha256": "e47bb8c410aafa2c11403e9d674b4d2d3e08d41a5f7710eb958719ed4573468e",
@@ -853,25 +863,10 @@
       "bytes": 3798,
       "physical_lines": 64
     },
-    "runtime/cmake/VantaPublicRuntimeConfig.cmake.in": {
-      "sha256": "d28ab3d3117b0964096ded2b0e55549a918e5de906810fa88a0b8bc76a2793a1",
-      "bytes": 208,
-      "physical_lines": 5
-    },
     "runtime/CMakeLists.txt": {
       "sha256": "be13b98f898f33afb2ddcde378ebeac9a76de1565290b3b585874cd35fbcaa24",
       "bytes": 2758,
       "physical_lines": 47
-    },
-    "runtime/include/vanta/public_runtime/runtime.hpp": {
-      "sha256": "59fd31c4063213c6ece4ed1c2d5409485f792b9a844bd8ac930ef2b9fb4c32f5",
-      "bytes": 3829,
-      "physical_lines": 78
-    },
-    "runtime/include/vanta/public_runtime/scene.hpp": {
-      "sha256": "aad72b51ff6710e205f5b0c37a5aa024aec82d756ba71b37c83e597d4236e6bd",
-      "bytes": 5559,
-      "physical_lines": 136
     },
     "runtime/LICENSE": {
       "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
@@ -887,6 +882,21 @@
       "sha256": "67dcc06618e65c4e9b7a9fe7e18ff312366702aefbc8c52cc3902d5aa6c03628",
       "bytes": 5630,
       "physical_lines": 90
+    },
+    "runtime/cmake/VantaPublicRuntimeConfig.cmake.in": {
+      "sha256": "d28ab3d3117b0964096ded2b0e55549a918e5de906810fa88a0b8bc76a2793a1",
+      "bytes": 208,
+      "physical_lines": 5
+    },
+    "runtime/include/vanta/public_runtime/runtime.hpp": {
+      "sha256": "59fd31c4063213c6ece4ed1c2d5409485f792b9a844bd8ac930ef2b9fb4c32f5",
+      "bytes": 3829,
+      "physical_lines": 78
+    },
+    "runtime/include/vanta/public_runtime/scene.hpp": {
+      "sha256": "aad72b51ff6710e205f5b0c37a5aa024aec82d756ba71b37c83e597d4236e6bd",
+      "bytes": 5559,
+      "physical_lines": 136
     },
     "runtime/src/runtime.cpp": {
       "sha256": "facc3e6a32f8e91cf763cda9e8f9a847f10609104f9f9c4e84a2acdfbe06edea",
@@ -918,15 +928,45 @@
       "bytes": 1326,
       "physical_lines": 14
     },
-    "sdk/candidate-manifest.json": {
-      "sha256": "52c3e44b1cd24467344c99ca4f73f934692c4a840c4dc858f375eefd36d7bb7e",
-      "bytes": 13240,
-      "physical_lines": 345
-    },
     "sdk/CMakeLists.txt": {
       "sha256": "88e3b8fb416a88f770633972e0eb209fae4b38b52f14cee0164d1f96cb8c92b3",
       "bytes": 2549,
       "physical_lines": 41
+    },
+    "sdk/LICENSE": {
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "bytes": 11357,
+      "physical_lines": 201
+    },
+    "sdk/OPEN_CANOPY_CONTRACT.md": {
+      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
+      "bytes": 5011,
+      "physical_lines": 102
+    },
+    "sdk/PUBLIC-BOUNDARY-STATUS.md": {
+      "sha256": "e27d7a576f8c359bfc8395b3a39bbf224b9eae5d23e73e6620f4aba4c7ea0990",
+      "bytes": 1193,
+      "physical_lines": 20
+    },
+    "sdk/README.md": {
+      "sha256": "72cc95fa14c68ea670508a3d7b0a5b5f3f01a33fd446e790dfb3c9df3631c427",
+      "bytes": 1183,
+      "physical_lines": 10
+    },
+    "sdk/SERVICE_TRANSPORT.md": {
+      "sha256": "ed016a572414fcbd096b1d78b65dd90fb86f923c7e1e883c8bce8126ff833067",
+      "bytes": 319,
+      "physical_lines": 3
+    },
+    "sdk/VantaSDKConfig.cmake.in": {
+      "sha256": "5091bc44cdd3c8cc422431c38bd4a2fbab1b682f7e649ae58380cf0d768b8639",
+      "bytes": 268,
+      "physical_lines": 7
+    },
+    "sdk/candidate-manifest.json": {
+      "sha256": "52c3e44b1cd24467344c99ca4f73f934692c4a840c4dc858f375eefd36d7bb7e",
+      "bytes": 13240,
+      "physical_lines": 345
     },
     "sdk/examples/dotnet/ATTRIBUTION.md": {
       "sha256": "5b6189efb1c74b555afe568e21b196e29d56e42ceadffe295e1858df9557ade7",
@@ -963,11 +1003,6 @@
       "bytes": 597,
       "physical_lines": 12
     },
-    "sdk/examples/plugin/host.cpp": {
-      "sha256": "bac4b597ddc78a286119b8c7b3ccf7217b0770ce4ea9843b647f0d068dc59fb6",
-      "bytes": 2693,
-      "physical_lines": 77
-    },
     "sdk/examples/plugin/LICENSE": {
       "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
       "bytes": 11357,
@@ -977,6 +1012,11 @@
       "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
       "bytes": 5011,
       "physical_lines": 102
+    },
+    "sdk/examples/plugin/host.cpp": {
+      "sha256": "bac4b597ddc78a286119b8c7b3ccf7217b0770ce4ea9843b647f0d068dc59fb6",
+      "bytes": 2693,
+      "physical_lines": 77
     },
     "sdk/examples/plugin/plugin.c": {
       "sha256": "918d729bc4f2c71deac900d78921927873fb42973c20e7c51dbd58a499d64d63",
@@ -1023,20 +1063,20 @@
       "bytes": 1132,
       "physical_lines": 30
     },
-    "sdk/LICENSE": {
-      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
-      "bytes": 11357,
-      "physical_lines": 201
-    },
-    "sdk/OPEN_CANOPY_CONTRACT.md": {
-      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
-      "bytes": 5011,
-      "physical_lines": 102
-    },
     "sdk/packages/vanta-cpp/ATTRIBUTION.md": {
       "sha256": "5b6189efb1c74b555afe568e21b196e29d56e42ceadffe295e1858df9557ade7",
       "bytes": 3798,
       "physical_lines": 64
+    },
+    "sdk/packages/vanta-cpp/LICENSE": {
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "bytes": 11357,
+      "physical_lines": 201
+    },
+    "sdk/packages/vanta-cpp/OPEN_CANOPY_CONTRACT.md": {
+      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
+      "bytes": 5011,
+      "physical_lines": 102
     },
     "sdk/packages/vanta-cpp/cmake/VantaGame.cmake": {
       "sha256": "f6e53284e70c65dd20f19fa415e3b828671198de226e265a858f94732f114ced",
@@ -1052,16 +1092,6 @@
       "sha256": "2ce417f77de6d937e6e154ad508a3e4f78fe9c6dec781c283b24364627773653",
       "bytes": 1514,
       "physical_lines": 35
-    },
-    "sdk/packages/vanta-cpp/LICENSE": {
-      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
-      "bytes": 11357,
-      "physical_lines": 201
-    },
-    "sdk/packages/vanta-cpp/OPEN_CANOPY_CONTRACT.md": {
-      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
-      "bytes": 5011,
-      "physical_lines": 102
     },
     "sdk/packages/vanta-dotnet/src/Vanta.Game/ATTRIBUTION.md": {
       "sha256": "5b6189efb1c74b555afe568e21b196e29d56e42ceadffe295e1858df9557ade7",
@@ -1093,15 +1123,15 @@
       "bytes": 920,
       "physical_lines": 22
     },
-    "sdk/packages/vanta-dotnet/src/Vanta.Interop/Abi.cs": {
-      "sha256": "1e057ce3850d48785ae08c03956b3f22e369ae8eeabb0396b73c3cfdabef2e51",
-      "bytes": 304,
-      "physical_lines": 5
-    },
     "sdk/packages/vanta-dotnet/src/Vanta.Interop/ATTRIBUTION.md": {
       "sha256": "5b6189efb1c74b555afe568e21b196e29d56e42ceadffe295e1858df9557ade7",
       "bytes": 3798,
       "physical_lines": 64
+    },
+    "sdk/packages/vanta-dotnet/src/Vanta.Interop/Abi.cs": {
+      "sha256": "1e057ce3850d48785ae08c03956b3f22e369ae8eeabb0396b73c3cfdabef2e51",
+      "bytes": 304,
+      "physical_lines": 5
     },
     "sdk/packages/vanta-dotnet/src/Vanta.Interop/LICENSE": {
       "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
@@ -1168,31 +1198,6 @@
       "bytes": 5011,
       "physical_lines": 102
     },
-    "sdk/packages/vanta-rs/vanta/ATTRIBUTION.md": {
-      "sha256": "5b6189efb1c74b555afe568e21b196e29d56e42ceadffe295e1858df9557ade7",
-      "bytes": 3798,
-      "physical_lines": 64
-    },
-    "sdk/packages/vanta-rs/vanta/Cargo.toml": {
-      "sha256": "02dd40c4fe36a69409c9bb56b7757efd4236f690060399c2894482a68d859fda",
-      "bytes": 157,
-      "physical_lines": 8
-    },
-    "sdk/packages/vanta-rs/vanta/LICENSE": {
-      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
-      "bytes": 11357,
-      "physical_lines": 201
-    },
-    "sdk/packages/vanta-rs/vanta/OPEN_CANOPY_CONTRACT.md": {
-      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
-      "bytes": 5011,
-      "physical_lines": 102
-    },
-    "sdk/packages/vanta-rs/vanta/src/lib.rs": {
-      "sha256": "cedf89fecb93bf58f5622075fb2058035c9dc36c96d5cd597899d0a4ebf6f159",
-      "bytes": 3109,
-      "physical_lines": 43
-    },
     "sdk/packages/vanta-rs/vanta-module/ATTRIBUTION.md": {
       "sha256": "5b6189efb1c74b555afe568e21b196e29d56e42ceadffe295e1858df9557ade7",
       "bytes": 3798,
@@ -1243,20 +1248,30 @@
       "bytes": 294,
       "physical_lines": 5
     },
-    "sdk/PUBLIC-BOUNDARY-STATUS.md": {
-      "sha256": "e27d7a576f8c359bfc8395b3a39bbf224b9eae5d23e73e6620f4aba4c7ea0990",
-      "bytes": 1193,
-      "physical_lines": 20
+    "sdk/packages/vanta-rs/vanta/ATTRIBUTION.md": {
+      "sha256": "5b6189efb1c74b555afe568e21b196e29d56e42ceadffe295e1858df9557ade7",
+      "bytes": 3798,
+      "physical_lines": 64
     },
-    "sdk/README.md": {
-      "sha256": "72cc95fa14c68ea670508a3d7b0a5b5f3f01a33fd446e790dfb3c9df3631c427",
-      "bytes": 1183,
-      "physical_lines": 10
+    "sdk/packages/vanta-rs/vanta/Cargo.toml": {
+      "sha256": "02dd40c4fe36a69409c9bb56b7757efd4236f690060399c2894482a68d859fda",
+      "bytes": 157,
+      "physical_lines": 8
     },
-    "sdk/SERVICE_TRANSPORT.md": {
-      "sha256": "ed016a572414fcbd096b1d78b65dd90fb86f923c7e1e883c8bce8126ff833067",
-      "bytes": 319,
-      "physical_lines": 3
+    "sdk/packages/vanta-rs/vanta/LICENSE": {
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "bytes": 11357,
+      "physical_lines": 201
+    },
+    "sdk/packages/vanta-rs/vanta/OPEN_CANOPY_CONTRACT.md": {
+      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
+      "bytes": 5011,
+      "physical_lines": 102
+    },
+    "sdk/packages/vanta-rs/vanta/src/lib.rs": {
+      "sha256": "cedf89fecb93bf58f5622075fb2058035c9dc36c96d5cd597899d0a4ebf6f159",
+      "bytes": 3109,
+      "physical_lines": 43
     },
     "sdk/templates/cpp-game/ATTRIBUTION.md": {
       "sha256": "5b6189efb1c74b555afe568e21b196e29d56e42ceadffe295e1858df9557ade7",
@@ -1273,40 +1288,40 @@
       "bytes": 11357,
       "physical_lines": 201
     },
-    "sdk/templates/cpp-game/main.cpp": {
-      "sha256": "d8a59e4f245df3b93bedd915d227b137c78f655ec714b525b0ca6695d8f71a59",
-      "bytes": 342,
-      "physical_lines": 3
-    },
     "sdk/templates/cpp-game/OPEN_CANOPY_CONTRACT.md": {
       "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
       "bytes": 5011,
       "physical_lines": 102
+    },
+    "sdk/templates/cpp-game/main.cpp": {
+      "sha256": "d8a59e4f245df3b93bedd915d227b137c78f655ec714b525b0ca6695d8f71a59",
+      "bytes": 342,
+      "physical_lines": 3
     },
     "sdk/templates/python-game/ATTRIBUTION.md": {
       "sha256": "5b6189efb1c74b555afe568e21b196e29d56e42ceadffe295e1858df9557ade7",
       "bytes": 3798,
       "physical_lines": 64
     },
-    "sdk/templates/python-game/game.py": {
-      "sha256": "7263623b531b170529ffd811fd3e5e10ea545b4f3bab0528d6434cf499857985",
-      "bytes": 385,
-      "physical_lines": 17
-    },
     "sdk/templates/python-game/LICENSE": {
       "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
       "bytes": 11357,
       "physical_lines": 201
     },
-    "sdk/templates/python-game/main.py": {
-      "sha256": "fd4c888804a57a3ca369caab72250f3359b15986fbb259a3418dc97b2927bdf6",
-      "bytes": 500,
-      "physical_lines": 10
-    },
     "sdk/templates/python-game/OPEN_CANOPY_CONTRACT.md": {
       "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
       "bytes": 5011,
       "physical_lines": 102
+    },
+    "sdk/templates/python-game/game.py": {
+      "sha256": "7263623b531b170529ffd811fd3e5e10ea545b4f3bab0528d6434cf499857985",
+      "bytes": 385,
+      "physical_lines": 17
+    },
+    "sdk/templates/python-game/main.py": {
+      "sha256": "fd4c888804a57a3ca369caab72250f3359b15986fbb259a3418dc97b2927bdf6",
+      "bytes": 500,
+      "physical_lines": 10
     },
     "sdk/tests/local_services_tests.cpp": {
       "sha256": "cb043e800769cee8df4774f219a6b136c73c3f21b7b5ec8ea6aeacd3cb12f236",
@@ -1317,11 +1332,6 @@
       "sha256": "240762aa3185b2953f29e80e076ccbbf0d29110c3374d37e4ede6fcdd7e05602",
       "bytes": 7945,
       "physical_lines": 140
-    },
-    "sdk/VantaSDKConfig.cmake.in": {
-      "sha256": "5091bc44cdd3c8cc422431c38bd4a2fbab1b682f7e649ae58380cf0d768b8639",
-      "bytes": 268,
-      "physical_lines": 7
     },
     "tools/test_license_packaging.py": {
       "sha256": "ce9ae7efd3de89a2062f58bcb3f99a9070e1e30c6c13971157579e6628d7bdfb",
@@ -1348,15 +1358,30 @@
       "bytes": 3798,
       "physical_lines": 64
     },
-    "ui/cmake/VantaUiModelsConfig.cmake.in": {
-      "sha256": "fad566723c15390f3f0140b647843cc4f32cb521527fa32642f19b5a28f3a334",
-      "bytes": 202,
-      "physical_lines": 5
-    },
     "ui/CMakeLists.txt": {
       "sha256": "f48d870936c4aea747af4275914a5cd88414ed87de252d36cc7fe0add7dcb7e9",
       "bytes": 2856,
       "physical_lines": 50
+    },
+    "ui/LICENSE": {
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "bytes": 11357,
+      "physical_lines": 201
+    },
+    "ui/OPEN_CANOPY_CONTRACT.md": {
+      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
+      "bytes": 5011,
+      "physical_lines": 102
+    },
+    "ui/README.md": {
+      "sha256": "a78e15feba00c8a49f28b279930d7efa0fdacd490eabcb8e97ddecdd84cd4fad",
+      "bytes": 4257,
+      "physical_lines": 73
+    },
+    "ui/cmake/VantaUiModelsConfig.cmake.in": {
+      "sha256": "fad566723c15390f3f0140b647843cc4f32cb521527fa32642f19b5a28f3a334",
+      "bytes": 202,
+      "physical_lines": 5
     },
     "ui/include/vanta/ui/accessibility.hpp": {
       "sha256": "be2e9671b623566423493f7f572131a8eac80a54fca13dbc322b3b609439086a",
@@ -1402,21 +1427,6 @@
       "sha256": "171877d0a0c30331a8b18ed283cb8dc6eccb90fd7cee2c2e52d8fe0a0b078a0d",
       "bytes": 4629,
       "physical_lines": 137
-    },
-    "ui/LICENSE": {
-      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
-      "bytes": 11357,
-      "physical_lines": 201
-    },
-    "ui/OPEN_CANOPY_CONTRACT.md": {
-      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
-      "bytes": 5011,
-      "physical_lines": 102
-    },
-    "ui/README.md": {
-      "sha256": "a78e15feba00c8a49f28b279930d7efa0fdacd490eabcb8e97ddecdd84cd4fad",
-      "bytes": 4257,
-      "physical_lines": 73
     },
     "ui/src/accessibility.cpp": {
       "sha256": "9e2257af47c97a25170a1be43b0904f9b62033748379ba3f65c984a48f657f1d",
@@ -1478,15 +1488,35 @@
       "bytes": 3798,
       "physical_lines": 64
     },
-    "utilities/cmake/VantaUtilitiesConfig.cmake.in": {
-      "sha256": "bba73f2adc22799932a6ffb2ce339efde260749e4a315ec698e0683cc1a35720",
-      "bytes": 188,
-      "physical_lines": 5
-    },
     "utilities/CMakeLists.txt": {
       "sha256": "f98173f48f078fe748bfec6b8f3ed335afa22940e782a868f71ea13901d7324b",
       "bytes": 8217,
       "physical_lines": 147
+    },
+    "utilities/LICENSE": {
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "bytes": 11357,
+      "physical_lines": 201
+    },
+    "utilities/OPEN_CANOPY_CONTRACT.md": {
+      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
+      "bytes": 5011,
+      "physical_lines": 102
+    },
+    "utilities/README.md": {
+      "sha256": "0b6e1e1cb1ffc9ee9ec5040ea94ff360d6f9033b7938d991f070df6e0838313a",
+      "bytes": 1709,
+      "physical_lines": 28
+    },
+    "utilities/STORAGE.md": {
+      "sha256": "aae8b7248a9aaf7805b13c2faf07bd633172d13e279e7d12c4ba381862a4ab2e",
+      "bytes": 892,
+      "physical_lines": 13
+    },
+    "utilities/cmake/VantaUtilitiesConfig.cmake.in": {
+      "sha256": "bba73f2adc22799932a6ffb2ce339efde260749e4a315ec698e0683cc1a35720",
+      "bytes": 188,
+      "physical_lines": 5
     },
     "utilities/include/vanta/assets/file_watch.hpp": {
       "sha256": "db1132ac3f470ca33c299df4dce0ba0d6fda84bc9e8ef68f26ade45f97567af3",
@@ -1643,21 +1673,6 @@
       "bytes": 2109,
       "physical_lines": 43
     },
-    "utilities/LICENSE": {
-      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
-      "bytes": 11357,
-      "physical_lines": 201
-    },
-    "utilities/OPEN_CANOPY_CONTRACT.md": {
-      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
-      "bytes": 5011,
-      "physical_lines": 102
-    },
-    "utilities/README.md": {
-      "sha256": "0b6e1e1cb1ffc9ee9ec5040ea94ff360d6f9033b7938d991f070df6e0838313a",
-      "bytes": 1709,
-      "physical_lines": 28
-    },
     "utilities/src/asset_file_watch.cpp": {
       "sha256": "db1dd8eb1efd0e88e39226f2b297a80ea4171a531b4ff5bff31bcccb105b4316",
       "bytes": 21365,
@@ -1783,11 +1798,6 @@
       "bytes": 6019,
       "physical_lines": 194
     },
-    "utilities/STORAGE.md": {
-      "sha256": "aae8b7248a9aaf7805b13c2faf07bd633172d13e279e7d12c4ba381862a4ab2e",
-      "bytes": 892,
-      "physical_lines": 13
-    },
     "utilities/tests/additive_import_tests.cpp": {
       "sha256": "dad206789b06c5f8e6b1c3bc154d39802bb3da29af09d93107ebbfccf140fff1",
       "bytes": 7575,
@@ -1903,35 +1913,45 @@
       "bytes": 3243,
       "physical_lines": 41
     },
-    "VERIFICATION.md": {
-      "sha256": "a40fd31f814ece7c8c5ee763d3327ca258ed3b1b78543098a4175bc6d3d31f35",
-      "bytes": 16065,
-      "physical_lines": 254
-    },
     "windows/ATTRIBUTION.md": {
       "sha256": "5b6189efb1c74b555afe568e21b196e29d56e42ceadffe295e1858df9557ade7",
       "bytes": 3798,
       "physical_lines": 64
     },
-    "windows/cmake/embed_binary.cmake": {
-      "sha256": "a460ee544f23b9f2625f4e25b552e6f78ffdca69de91cdb881acc4b263c3f89b",
-      "bytes": 1263,
-      "physical_lines": 27
+    "windows/CMakeLists.txt": {
+      "sha256": "52351f1472678caa9ab4d5a720b29499275d04bed10860408bf8c84485ee2e4b",
+      "bytes": 4696,
+      "physical_lines": 69
+    },
+    "windows/LICENSE": {
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "bytes": 11357,
+      "physical_lines": 201
+    },
+    "windows/OPEN_CANOPY_CONTRACT.md": {
+      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
+      "bytes": 5011,
+      "physical_lines": 102
+    },
+    "windows/README.md": {
+      "sha256": "22b5d95f925a46e9ddbf543184929909beadf2982239f1bc76cf773bafa8bf60",
+      "bytes": 3855,
+      "physical_lines": 64
     },
     "windows/cmake/VantaWindowsUiSupportConfig.cmake.in": {
       "sha256": "316ed2f7cae95b2bb1a2d72296b176a38c0dbfc7c8fd717752746c59d8e6c132",
       "bytes": 217,
       "physical_lines": 5
     },
+    "windows/cmake/embed_binary.cmake": {
+      "sha256": "a460ee544f23b9f2625f4e25b552e6f78ffdca69de91cdb881acc4b263c3f89b",
+      "bytes": 1263,
+      "physical_lines": 27
+    },
     "windows/cmake/webview2_architecture.cmake": {
       "sha256": "311dc753be050292fc37400c51130977cbf102d9f50a9c681edb051dc1837f3d",
       "bytes": 1463,
       "physical_lines": 38
-    },
-    "windows/CMakeLists.txt": {
-      "sha256": "52351f1472678caa9ab4d5a720b29499275d04bed10860408bf8c84485ee2e4b",
-      "bytes": 4696,
-      "physical_lines": 69
     },
     "windows/include/vanta/ui/dpi_metrics_win32.hpp": {
       "sha256": "c819720f2f1d067044df3f0f5e2384e399aa1fedb6cfb4fc9938efe5ba75aff5",
@@ -1957,21 +1977,6 @@
       "sha256": "d6b213474f8abd566d6e1d8b333e7dbfa90f2309c51847ddc8a1f7d91700b149",
       "bytes": 2353,
       "physical_lines": 50
-    },
-    "windows/LICENSE": {
-      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
-      "bytes": 11357,
-      "physical_lines": 201
-    },
-    "windows/OPEN_CANOPY_CONTRACT.md": {
-      "sha256": "71b3e9e86fbd131c0f5854bbec41a149467131dadb7f7ee4f47e2b3c17bc76e7",
-      "bytes": 5011,
-      "physical_lines": 102
-    },
-    "windows/README.md": {
-      "sha256": "22b5d95f925a46e9ddbf543184929909beadf2982239f1bc76cf773bafa8bf60",
-      "bytes": 3855,
-      "physical_lines": 64
     },
     "windows/tests/embed_binary_tests.cpp": {
       "sha256": "c602c89a55e24e09b70856f9dd8d6bff6506fc8df6f1b56da0604abb76e72305",

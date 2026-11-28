@@ -53,7 +53,7 @@ line target; the manifest records the actual counts and their definitions.
 The examples/runtime-renderer program connects input through the actual runtime,
 scene commands and hierarchy to rendered pixels. It checks visual movement,
 release/pause/single-step, snapshot restoration, HDR storage and resource failure.
-It runs headlessly with synthetic input. The separate examples/audio-renderer
+It runs headlessly with synthetic input. On Windows, an optional developer-only native preview target in the same example presents a synthetic scene through the public Win32 presenter; see its README. The separate examples/audio-renderer
 coordinator connects mapped input, committed scene pixels and PCM output using
 an in-memory WAV fixture, caller-authored triangle and memory output backend.
 It does not open a native window or play through a physical audio device.

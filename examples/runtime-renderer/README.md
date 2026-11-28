@@ -26,3 +26,20 @@ Input is synthetic and deterministic, not captured from a physical keyboard.
 There is no visible window, file output, networking, GPU or native-half arithmetic.
 Applications supply their own event pump, display host and optional renderer
 implementation. This example does not activate private SDK-host services.
+
+## Optional native Windows preview
+
+Configure the example with `-DVANTA_PUBLIC_BUILD_NATIVE_PREVIEW=ON` on Windows.
+Build target `vanta_public_core_preview`. It creates a normal local window and
+presents a fixed-size synthetic triangle from the actual public runtime and CPU
+reference renderer through the caller-owned Win32 presenter. Left/right move the
+triangle; Home resets it. Resize scales the last completed BGRA image. No global
+input hooks, physical capture, networking, file access, GPU or private host
+connection is used. This is a developer sample, not VANTA Studio or a distribution.
+
+Run `vanta_public_core_preview --self-test` for the noninteractive frame test;
+it verifies movement changes pixels, resetting restores the original bytes,
+the runtime does not advance ticks, clamping and display alpha. CTest also
+registers this test when the optional target is enabled. A successful frame test
+does not establish visible window behavior; that requires a separate interactive
+check.
