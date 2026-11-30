@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "vanta-public-core",
+  "version": "0.3.0",
+  "description": "Inspect, verify and reproduce the Apache-2.0 VANTA Public Core source candidate.",
+  "author": {
+    "name": "The Hidden Canopy LLC"
+  },
+  "repository": "https://github.com/The-Hidden-Canopy/VANTA-Public-Core",
+  "license": "Apache-2.0",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "VANTA Public Core",
+        "shortDescription": "Inspect, verify and reproduce the Apache-2.0 VANTA Public Core source candidate.",
+        "developerName": "The Hidden Canopy LLC",
+        "category": "Developer Tools",
+        "websiteURL": "https://github.com/The-Hidden-Canopy/VANTA-Public-Core",
+        "brandColor": "#334155"
+      }
+    }
+  }
+}

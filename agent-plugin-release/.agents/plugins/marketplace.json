@@ -1,0 +1,20 @@
+{
+  "name": "vanta-public-core-release",
+  "interface": {
+    "displayName": "VANTA Public Core agent integrations"
+  },
+  "plugins": [
+    {
+      "name": "vanta-public-core",
+      "source": {
+        "source": "local",
+        "path": "./plugins/vanta-public-core"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

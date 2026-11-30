@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "vanta-public-core": {
+      "type": "stdio",
+      "command": "python",
+      "args": [
+        "-B",
+        "${CLAUDE_PLUGIN_ROOT}/server/main.py"
+      ]
+    }
+  }
+}

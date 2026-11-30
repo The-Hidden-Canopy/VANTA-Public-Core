@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:vanta.public.scope.v1",
+  "type": "object",
+  "required": [
+    "schema",
+    "root"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "vanta.public.scope.v1"
+    },
+    "root": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 4000
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "vanta-public-core-release",
+  "owner": {
+    "name": "The Hidden Canopy LLC"
+  },
+  "plugins": [
+    {
+      "name": "vanta-public-core",
+      "source": "./plugins/vanta-public-core",
+      "description": "VANTA Public Core agent integrations"
+    }
+  ],
+  "description": "Free public agent plugin integration."
+}

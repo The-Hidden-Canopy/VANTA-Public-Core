@@ -1,0 +1,10 @@
+{
+  "name": "vanta-public-core-mcp",
+  "version": "0.3.1",
+  "description": "Read-only local VANTA Public Core snapshot and license verification through MCP.",
+  "author": {
+    "name": "The Hidden Canopy LLC"
+  },
+  "repository": "https://github.com/The-Hidden-Canopy/VANTA-Public-Core",
+  "license": "Apache-2.0"
+}

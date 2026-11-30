@@ -1,0 +1,17 @@
+{
+  "schema": "hidden-canopy.plugin-release-bundle.v1",
+  "artifacts": [
+    {
+      "slug": "vanta-public-core",
+      "archive": "vanta-public-core-0.3.0.zip",
+      "sha256": "0af5337a463de39bb880947d2ee228e0549be89b99c63edd87edf2cb8072e28c",
+      "bytes": 17939
+    },
+    {
+      "slug": "vanta-public-core-mcp",
+      "archive": "vanta-public-core-mcp-0.3.1.zip",
+      "sha256": "c80cb814d6bd88c5926f20d514623f2e9f5c9b81580aa38602dfe56a6461c43d",
+      "bytes": 38916
+    }
+  ]
+}

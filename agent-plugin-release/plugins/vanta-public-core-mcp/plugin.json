@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "vanta-public-core-mcp",
+  "version": "0.3.1",
+  "description": "Read-only local VANTA Public Core snapshot and license verification through MCP.",
+  "author": {
+    "name": "The Hidden Canopy LLC"
+  },
+  "repository": "https://github.com/The-Hidden-Canopy/VANTA-Public-Core",
+  "license": "Apache-2.0",
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true,
+      "interface": {
+        "displayName": "VANTA Public Core MCP",
+        "shortDescription": "Read-only local VANTA Public Core snapshot and license verification through MCP.",
+        "developerName": "The Hidden Canopy LLC",
+        "category": "Developer Tools",
+        "websiteURL": "https://github.com/The-Hidden-Canopy/VANTA-Public-Core",
+        "brandColor": "#334155"
+      }
+    }
+  }
+}
