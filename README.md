@@ -1,5 +1,23 @@
 # VANTA Public Core: 0.1.0 source candidate
 
+[English](#english-overview) · [简体中文](#简体中文) · [日本語](#日本語) · [Français](#français)
+
+### English overview
+
+VANTA Public Core is the public source foundation and standalone SDK for VANTA. It includes base libraries and a native plugin interface. It is a development candidate, separate from the VANTA desktop alpha.
+
+### 简体中文
+
+VANTA Public Core 是 VANTA 的公开源码基础与独立 SDK，包含基础库和原生插件接口。这是一个开发候选版本，与 VANTA 桌面 Alpha 版分别发布。
+
+### 日本語
+
+VANTA Public Core は、VANTA の公開ソース基盤と独立した SDK です。基盤ライブラリとネイティブプラグイン用インターフェースを含む開発候補版で、VANTA デスクトップのアルファ版とは別です。
+
+### Français
+
+VANTA Public Core est le socle de code public et le SDK autonome de VANTA. Il comprend des bibliothèques de base et une interface pour les extensions natives. Cette version de développement est distincte de l’alpha de bureau VANTA.
+
 This is a source development candidate, not a complete production release.
 Its included public source and documentation are licensed under
 Apache-2.0; see LICENSE. The existing Open Canopy boundary contract is included
